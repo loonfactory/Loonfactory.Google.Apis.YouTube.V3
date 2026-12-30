@@ -38,7 +38,7 @@ This project aims to develop a YouTube API V3 client for C# applications, making
 
 ## Development Environment
 
-- **Language & Framework**: C#, .NET Core 6.0+
+- **Language & Framework**: C#, .NET 10.0+
 - **Dependency Injection**: Built-in DI framework
 - **HTTP Communication**: `HttpClient`
 
